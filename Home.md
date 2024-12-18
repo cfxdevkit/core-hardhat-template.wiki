@@ -2,7 +2,7 @@
 
 The **core-hardhat-template** is designed to simplify smart contract development and deployment on the Conflux **Core Space** blockchain.  
 
-This template integrates **Hardhat** with **cfx-sdk (Cive)**, offering a robust environment to kickstart your blockchain project.
+This template integrates **Hardhat** with **[Cive](https://cive.zyx.ee/)**, offering a robust environment to kickstart your blockchain project.
 
 ---
 
