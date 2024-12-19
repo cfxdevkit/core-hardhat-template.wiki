@@ -132,4 +132,4 @@ hh balance --network confluxCoreTestnet
 
 ----
 
-With these steps, you’re now ready to test and deploy smart contracts on Conflux Core!
+With these steps, you’re now ready to deploy smart contracts on Conflux Core!
